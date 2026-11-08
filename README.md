@@ -17,8 +17,10 @@ I ignore advertisements, so please don't send them to me (scammers can kiss my a
 
 - With a side of  depression, I can also be not mentally, ok, so I might have to take breaks from interacting with you or my friends, but if I'm feeling better, I will verbally say it
 
-- with a main course of emetophobia, if u make vomit noises as a "joke," I will not talk to u (unless it's 4 acting; then that's fine, just not realistic). I might stay away from you if I know you irl, but online I won't be ignoring you (I don't ghost people like that :> )  
+- With a main course of emetophobia, if u make vomit noises as a "joke," I will not talk to u (unless it's 4 acting; then that's fine, just not realistic). I might stay away from you if I know you irl, but online I won't be ignoring you (I don't ghost people like that :> )  
 
-{!!DNI IF!!} ableist, and/or forcing religion (don't do this to my friends and me; that is straight-up disrespectful), racist, homophobic, transphobic, pedophile, z00phile, fictionkinphobic person who fakes disorders, unkind person, closed-minded, not respecting boundaries, venting to me if not asked (I am NOT your local therapist unless you are a close friend then maybe i sometimes dont want to be vented on due to people doing that in the past :( ) (also if you're making inappropriate/18+ jokes I WILL BLOCK YOU I'M A MINOR, it's just pure disgusting when people make these jokes around me)
+{!!DNI IF!!} ableist, and/or forcing religion (don't do this to my friends and me; that is straight-up disrespectful), racist, homophobic, transphobic, pedophile, z00phile, fictionkinphobic person who fakes disorders, unkind person, closed-minded, not respecting boundaries, venting to me if not asked (I am NOT your local therapist unless you are a close friend then maybe i sometimes dont want to be vented on due to people doing that in the past :( ) (also if you're making inappropriate/18+ jokes I WILL BLOCK YOU I'M A MINOR, it's just pure disgusting when people make these jokes around me) 
+
+if you support viziepop (i only like her characters) and youtooz, genuinely FUCKING block me?!; I heard they have controversy (specifically vizie)
 
 [interests!!} smg4/calling all villains, Balto(the cartoon version), Bridgerton (mainly season 1!!) Tangled, drawing, FNAF, SATBK, Sonic(Forces and the black knight), drawing, role-playing, etc!! (FEEL FREE TO ASK QUESTIONS ABT THE INTERESTS!!)˚.⋆✮⋆𖦹˚.⋆  
