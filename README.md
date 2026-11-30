@@ -9,15 +9,15 @@ I am mostly active on Ponytown (or afk if I'm doing something else). You can fin
 
 I sadly don't like cuddles from people I don't know as well, and not piles (unless I'm not doing well), as long as you DON'T cover my friends and/or me. I don't mind if you send whispers/party or other things (I type fast so that I will get to you asap), but I could be busy or not doing/feeling good; I do respond if I do want to, 
 
-If you are over 30 or an old man/woman in general (MINUS 18+ PEOPLE) DNI I AM A MINOR (18 is preferable just as long your not a creep)
+If you are over 30 or an old man/woman in general (MINUS 18+ PEOPLE) DNI I AM A MINOR (18 is preferable as long as you're not a creep)
 
 I ignore advertisements, so please don't send them to me (scammers can kiss my ass in a bad way) 
 
 {!!!B4 U INT!!!} (VERY IMPORTANT) (LISTEN UP!) 
 
-- With autism, I can get overstimulated, so I cannot be okay, so plz be aware, but if you're a close friend I am comfortable with you, then u can int (u can int if I'm doing a lil better) 
+- With autism, I can get overstimulated, so I cannot be okay, so plz be aware, but if you're a close friend I am comfortable with, then u can int (u can int if I'm doing a lil better) 
 
-- With a side of  depression, I can also be not mentally, ok, so I might have to take breaks from interacting with you or my friends, but if I'm feeling better, I will verbally say it
+- With a side of  depression, I can also not be mentally ok, so I might have to take breaks from interacting with you or my friends, but if I'm feeling better, I will verbally say it
 
 - With a main course of emetophobia, if u make vomit noises as a "joke," I will not talk to u (unless it's 4 acting; then that's fine, just not realistic). I might stay away from you if I know you irl, but online I won't be ignoring you (I don't ghost people like that :> )  
 
